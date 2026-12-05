@@ -54,10 +54,10 @@ How it works:
 
 **Result:** five accounts created and added to their groups (HR, Sales, IT, Helpdesk) in one run.
 
-!\[Bulk user creation output](screenshots/01-bulk-users-output.png)
+![Bulk user creation output](screenshots/01-bulk-users-output.png)
 *The script creating five users from the CSV. The password prompt is hidden.*
 
-!\[New users in Active Directory](screenshots/02-bulk-users-in-aduc.png)
+![New users in Active Directory](screenshots/02-bulk-users-in-aduc.png)
 *The new accounts in `Corp > Users` in Active Directory Users and Computers.*
 
 ## 2\. Clear-TempFiles.ps1
@@ -76,7 +76,7 @@ It only touches the temp folders, and only files past the age cutoff. The summar
 
 **Result:** in my test I created 50 backdated test files (250 MB). The script deleted all 50 and none were left afterward.
 
-!\[Temp cleanup output](screenshots/03-clear-temp-output.png)
+![Temp cleanup output](screenshots/03-clear-temp-output.png)
 *Before: 50 test files (250 MB). The script's summary. After: 0 test files. The warning appears because I ran it as a standard user.*
 
 ## 3\. Get-HardwareInventory.ps1
@@ -93,10 +93,10 @@ Collects computer name, domain, manufacturer, model, serial number, OS and build
 
 The results are shown on screen and saved to `HardwareInventory.csv`.
 
-!\[Hardware inventory output](screenshots/04-inventory-output.png)
+![Hardware inventory output](screenshots/04-inventory-output.png)
 *Inventory for Client01. Serial number and MAC address are blurred.*
 
-!\[Inventory CSV](screenshots/05-inventory-csv.png)
+![Inventory CSV](screenshots/05-inventory-csv.png)
 *The same data saved as a CSV that opens in Excel or any spreadsheet tool.*
 
 \---
